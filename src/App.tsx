@@ -397,38 +397,12 @@ function PlaymoreLogo({ size = 'md' }: { size?: 'sm' | 'md' | 'lg' }) {
 
   return (
     <div className="flex items-center gap-2.5" aria-label="GearUp">
-      <div className={`${iconSize} flex-shrink-0`}>
-        <svg viewBox="0 0 64 64" fill="none" className="w-full h-full" aria-hidden="true">
-          <defs>
-            <linearGradient id="playmore-logo-gradient" x1="13" y1="5" x2="53" y2="58" gradientUnits="userSpaceOnUse">
-              <stop stopColor="#fbbf24" />
-              <stop offset="0.42" stopColor="#f43f8f" />
-              <stop offset="0.7" stopColor="#8b5cf6" />
-              <stop offset="1" stopColor="#0ea5e9" />
-            </linearGradient>
-            <linearGradient id="playmore-orbit-gradient" x1="4" y1="44" x2="61" y2="27" gradientUnits="userSpaceOnUse">
-              <stop stopColor="#f59e0b" />
-              <stop offset="0.5" stopColor="#ec4899" />
-              <stop offset="1" stopColor="#06b6d4" />
-            </linearGradient>
-          </defs>
-          <text
-            x="9"
-            y="52"
-            fill="url(#playmore-logo-gradient)"
-            fontFamily="Outfit, sans-serif"
-            fontSize="58"
-            fontWeight="900"
-            letterSpacing="-3"
-          >
-            G
-          </text>
-          <path d="M6 40.5c8.5 8 27.5 12.3 47.5 3.4 3.2-1.4 5.5-3 7.5-4.8" stroke="url(#playmore-orbit-gradient)" strokeWidth="4.5" strokeLinecap="round" />
-          <circle cx="8.5" cy="39.5" r="4" fill="#f59e0b" />
-        </svg>
+      <div className={`${iconSize} relative shrink-0 rounded-[25%] bg-[#241335]`} aria-hidden="true">
+        <span className="absolute inset-x-[22%] top-[20%] h-[34%] bg-linear-to-r from-[#fbbf24] to-[#f43f8f] [clip-path:polygon(50%_0,100%_58%,100%_100%,50%_43%,0_100%,0_58%)]" />
+        <span className="absolute inset-x-[22%] top-[46%] h-[34%] bg-linear-to-r from-[#8b5cf6] to-[#0ea5e9] [clip-path:polygon(50%_0,100%_58%,100%_100%,50%_43%,0_100%,0_58%)]" />
       </div>
       <span className={`font-display font-900 ${textSize} tracking-[-0.055em] leading-none text-[#241335]`}>
-        Ge<span className="text-[#f59e0b]">a</span><span className="text-[#ec4899]">r</span><span className="text-[#7c3aed]">U</span><span className="text-[#0ea5e9]">p</span>
+        GearUp
       </span>
     </div>
   )
